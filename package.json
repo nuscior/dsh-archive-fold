@@ -1,0 +1,56 @@
+{
+  "name": "dsh-archive-fold",
+  "version": "1.0.0",
+  "description": "Keeps each workspace's archived conversations in an Archived fold at the end of that workspace's section, instead of mixing them into the normal list.",
+  "type": "module",
+  "license": "MIT",
+  "author": "nuscior <nuscior@users.noreply.github.com>",
+  "homepage": "https://github.com/nuscior/dsh-archive-fold#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nuscior/dsh-archive-fold.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nuscior/dsh-archive-fold/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "cordis",
+    "workspace",
+    "ui"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}
