@@ -1,0 +1,8 @@
+{
+  "meta": {
+    "title": "Archived conversations fold",
+    "description": "Keeps each workspace's archived conversations in an Archived fold at the end of that workspace section, instead of mixing them into the normal list or piling them together.",
+    "detail": "docs/DETAIL.md"
+  },
+  "action": "Archived"
+}
